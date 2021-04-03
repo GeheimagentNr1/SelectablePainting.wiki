@@ -1,0 +1,1 @@
+- Bugfix Selectable Painting direction was not saved, because this feature was outsource from hanging entity in vanilla Minecraft
