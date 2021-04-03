@@ -1,0 +1,4 @@
+- Selectable Painting added
+- Selectable Painting can select the painting size
+- Selectable Painting can select the painting
+- Selectable Painting drops with the hanged up painting and painting size
