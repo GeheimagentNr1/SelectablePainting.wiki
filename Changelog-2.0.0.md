@@ -1,0 +1,3 @@
+- Updated mod metadata
+- Replaced the selection of the painting with (shift) right-click with a GUI with a preview
+- Added, that a painting size can be selected and a random painting with this size is placed.
