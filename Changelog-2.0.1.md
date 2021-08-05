@@ -1,0 +1,1 @@
+- Fixed crashes with mods that add motives for paintings
