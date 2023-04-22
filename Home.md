@@ -1,7 +1,7 @@
 Welcome to the Selectable Painting wiki!  
 
 This is a Minecraft Forge mod.  
-It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selectable-painting).
+It can be found on [CurseForge](https://www.curseforge.com/minecraft/mc-mods/selectable-painting) and [Modrinth](https://modrinth.com/mod/selectable-painting).  
 
 ## Versions
 * [[1.X.X]]
