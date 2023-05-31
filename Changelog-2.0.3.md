@@ -1,0 +1,1 @@
+- Fix self teleporting Selectable Paintings
